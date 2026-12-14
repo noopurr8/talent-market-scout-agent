@@ -1,0 +1,113 @@
+{
+  "market_brief": {
+    "role": "Software Engineer",
+    "location": "Texas",
+    "executive_summary": "Analysis of 30 Software Engineer job postings in Texas reveals hiring activity concentrated primarily across 12 unique employers. DataAnnotation and Year Up United lead the market sample in posting volume. Salary disclosures are present in a portion of listings, reflecting a diverse range of compensation.",
+    "total_postings_analysed": 30,
+    "insights": [
+      {
+        "insight": "Machine Learning appeared in 9 of 30 analysed postings (30.0%).",
+        "confidence": "Medium",
+        "evidence_count": 9,
+        "evidence": [
+          "5977636638",
+          "5978104034",
+          "5978961393",
+          "5981327292",
+          "5982351552",
+          "5982898102",
+          "5983535988",
+          "5992738610",
+          "6001153333"
+        ]
+      },
+      {
+        "insight": "Azure appeared in 1 of 30 analysed postings (3.3%).",
+        "confidence": "Low",
+        "evidence_count": 1,
+        "evidence": [
+          "5994979524"
+        ]
+      },
+      {
+        "insight": "Excel appeared in 1 of 30 analysed postings (3.3%).",
+        "confidence": "Low",
+        "evidence_count": 1,
+        "evidence": [
+          "5984657068"
+        ]
+      }
+    ],
+    "recommendations": [
+      {
+        "recommended_title": "Software Engineer",
+        "salary_min": 60000.0,
+        "salary_max": 299000.0,
+        "currency": "USD",
+        "salary_period": "not_available",
+        "top_skills": [
+          "machine learning",
+          "azure",
+          "excel"
+        ],
+        "rationale": "Based on retrieved job postings and employer-disclosed ranges spanning from 60000 to 299000 USD for Software Engineer and related titles in Texas."
+      }
+    ],
+    "outlook": {
+      "classification": "Competitive",
+      "reason": "The retrieved sample contains 30 postings, of which 30 (100.0%) were posted within the last 30 days. This indicates observed hiring activity, but does not establish candidate competition or hiring difficulty. Candidate supply, applicant volume, vacancy duration and time-to-hire data were not available. Therefore, the classification is provisional rather than a measured assessment of hiring difficulty.",
+      "confidence": "Low",
+      "evidence_count": 30
+    },
+    "limitations": [
+      "Predicted salary figures were excluded from salary recommendations.",
+      "Results depend on job API coverage, search terms and retrieval date.",
+      "Candidate supply, applicant volume, vacancy duration and time-to-hire data were unavailable."
+    ]
+  },
+  "run_metadata": {
+    "original_role": "Engineer",
+    "original_location": "Texas",
+    "final_role": "Software Engineer",
+    "final_location": "Texas",
+    "clarification_questions": [
+      "What specific type of role are you hiring for?"
+    ],
+    "clarification_answers": {
+      "What specific type of role are you hiring for?": "Software Engineer",
+      "role": "Software Engineer"
+    },
+    "assumptions": [],
+    "run_notes": [
+      "Hiring request received and processed.",
+      "Human clarification received.",
+      "Search plan created for Software Engineer in Texas.",
+      "Search titles: Software Engineer, Software Developer, Application Developer.",
+      "Target: 30 unique postings.",
+      "Requested date range: last 30 days.",
+      "Selected country code: us.",
+      "Selected currency: USD.",
+      "Selected Adzuna country code: us.",
+      "Selected salary currency: USD.",
+      "Applied posting date filter: 30 days.",
+      "Raw API records received: 30.",
+      "Unique posting IDs: 30.",
+      "Duplicate records before cleaning: 0.",
+      "Search 1: 'Software Engineer' returned 10 raw postings; 10 new unique postings.",
+      "Search 2: 'Software Developer' returned 10 raw postings; 10 new unique postings.",
+      "Search 3: 'Application Developer' returned 10 raw postings; 10 new unique postings.",
+      "Raw postings received: 30.",
+      "Unique cleaned postings: 30.",
+      "Duplicate postings removed: 0.",
+      "Salary currency: USD.",
+      "Salary period is not assumed without reliable source metadata.",
+      "Skill evidence records generated: 3.",
+      "Generated salary, skills, demand and evidence analysis.",
+      "Generated Pydantic-validated talent market brief.",
+      "Generated Markdown report from validated structured output."
+    ],
+    "total_postings": 30,
+    "currency": "USD",
+    "errors": []
+  }
+}

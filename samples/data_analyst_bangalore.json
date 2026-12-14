@@ -1,0 +1,103 @@
+{
+  "market_brief": {
+    "role": "I need a Data Analyst in Bangalore",
+    "location": "Bangalore",
+    "executive_summary": "The talent market for Data Analysts in Bangalore shows active recruitment across 19 unique employers out of 25 analysed postings. Only 4 percent of these postings disclose salary information, reflecting a market with limited direct compensation transparency in job listings.",
+    "total_postings_analysed": 25,
+    "insights": [
+      {
+        "insight": "Sql appeared in 3 of 25 analysed postings (12.0%).",
+        "confidence": "Medium",
+        "evidence_count": 3,
+        "evidence": [
+          "5983734064",
+          "5996767200",
+          "6000805227"
+        ]
+      },
+      {
+        "insight": "Power Bi appeared in 2 of 25 analysed postings (8.0%).",
+        "confidence": "Low",
+        "evidence_count": 2,
+        "evidence": [
+          "5983734064",
+          "5996767200"
+        ]
+      },
+      {
+        "insight": "Python appeared in 1 of 25 analysed postings (4.0%).",
+        "confidence": "Low",
+        "evidence_count": 1,
+        "evidence": [
+          "6000805227"
+        ]
+      }
+    ],
+    "recommendations": [
+      {
+        "recommended_title": "Data Analyst",
+        "salary_min": 1100000.0,
+        "salary_max": 1800000.0,
+        "currency": "INR",
+        "salary_period": "not_available",
+        "top_skills": [
+          "sql",
+          "power bi",
+          "python"
+        ],
+        "rationale": "The requested role aligns with the dominant job titles found in the market sample, and the salary range is directly supported by employer disclosures in the evidence ledger."
+      }
+    ],
+    "outlook": {
+      "classification": "Competitive",
+      "reason": "The retrieved sample contains 25 postings, of which 24 (96.0%) were posted within the last 30 days. This indicates observed hiring activity, but does not establish candidate competition or hiring difficulty. Candidate supply, applicant volume, vacancy duration and time-to-hire data were not available. Therefore, the classification is provisional rather than a measured assessment of hiring difficulty.",
+      "confidence": "Low",
+      "evidence_count": 25
+    },
+    "limitations": [
+      "Small sample size: only 25 unique postings were analysed. Results may not represent the entire hiring market.",
+      "Results depend on job API coverage, search terms and retrieval date.",
+      "Candidate supply, applicant volume, vacancy duration and time-to-hire data were unavailable."
+    ]
+  },
+  "run_metadata": {
+    "original_role": "I need a Data Analyst in Bangalore",
+    "original_location": "Bangalore",
+    "final_role": "I need a Data Analyst in Bangalore",
+    "final_location": "Bangalore",
+    "clarification_questions": [],
+    "clarification_answers": {},
+    "assumptions": [],
+    "run_notes": [
+      "Hiring request received and processed.",
+      "Search plan created for I need a Data Analyst in Bangalore in Bangalore.",
+      "Search titles: I need a Data Analyst in Bangalore, Senior I need a Data Analyst in Bangalore, Junior I need a Data Analyst in Bangalore.",
+      "Target: 30 unique postings.",
+      "Requested date range: last 30 days.",
+      "Selected country code: in.",
+      "Selected currency: INR.",
+      "Selected Adzuna country code: in.",
+      "Selected salary currency: INR.",
+      "Applied posting date filter: 30 days.",
+      "Raw API records received: 25.",
+      "Unique posting IDs: 25.",
+      "Duplicate records before cleaning: 0.",
+      "Search 1: 'I need a Data Analyst in Bangalore' returned 10 raw postings; 10 new unique postings.",
+      "Search 2: 'Senior I need a Data Analyst in Bangalore' returned 10 raw postings; 10 new unique postings.",
+      "Search 3: 'Junior I need a Data Analyst in Bangalore' returned 5 raw postings; 5 new unique postings.",
+      "Target was 30, but only 25 unique postings were retrieved after 3 search attempts.",
+      "Raw postings received: 25.",
+      "Unique cleaned postings: 25.",
+      "Duplicate postings removed: 0.",
+      "Salary currency: INR.",
+      "Salary period is not assumed without reliable source metadata.",
+      "Skill evidence records generated: 3.",
+      "Generated salary, skills, demand and evidence analysis.",
+      "Generated Pydantic-validated talent market brief.",
+      "Generated Markdown report from validated structured output."
+    ],
+    "total_postings": 25,
+    "currency": "INR",
+    "errors": []
+  }
+}
